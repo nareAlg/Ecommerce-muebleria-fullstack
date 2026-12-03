@@ -1,46 +1,55 @@
-# Mueblería Hermanos Jota — Sprint 7 y 8 (entrega final)
+# Mueblería Hermanos Jota — Proyecto Full-Stack
 
-E-commerce de mobiliario artesanal argentino, desarrollado con el stack MERN (MongoDB, Express, React y Node.js) como proyecto del curso de Desarrollador Full Stack.
+Proyecto de desarrollo web Full Stack basado en un e-commerce de mobiliario artesanal argentino, desarrollado originalmente en equipo como parte del curso de formación Full Stack MERN (MongoDB, Express, React y Node.js) del Instituto Tecnológico de Buenos Aires (ITBA).
 
-En esta entrega final la aplicación pasa a ser una plataforma de e-commerce completa, segura y desplegada en la nube: los clientes pueden crear una cuenta, iniciar sesión, comprar a su nombre y consultar su historial de pedidos, mientras que el alta, edición y baja de productos queda reservada a los administradores.
+En la entrega final de este proyecto, la aplicación pasó a ser una plataforma de e-commerce completa en la que clientes pueden crear una cuenta, iniciar sesión, comprar a su nombre y consultar su historial de pedidos, mientras que el alta, edición y baja de productos queda reservada a los administradores.
 
-## Índice
+### Sobre este repositorio
+Esta versión parte del proyecto colaborativo original y tiene como objetivo continuar su desarrollo de manera individual, incorporando nuevas funcionalidades, mejoras técnicas y optimizaciones.
 
-1. [Integrantes](#integrantes)
-2. [Sitio en producción](#sitio-en-producción)
-3. [Funcionalidades](#funcionalidades)
-4. [Arquitectura](#arquitectura)
-5. [Requisitos previos](#requisitos-previos)
-6. [Variables de entorno](#variables-de-entorno)
-7. [Instalación y ejecución](#instalación-y-ejecución)
-8. [Seed y usuarios de prueba](#seed-y-usuarios-de-prueba)
-9. [Modelos de datos](#modelos-de-datos)
-10. [API REST](#api-rest)
-11. [Rutas del frontend](#rutas-del-frontend)
-12. [Autenticación y seguridad](#autenticación-y-seguridad)
-13. [Pruebas automáticas](#pruebas-automáticas)
-14. [Despliegue](#despliegue)
-15. [Decisiones técnicas](#decisiones-técnicas)
-16. [Problemas frecuentes](#problemas-frecuentes)
-17. [Entregas anteriores](#entregas-anteriores)
+**Proyecto original:** https://github.com/LucianoMaciel10/Muebleria-Hermanos-Jota.git
 
----
+### Desarrollo individual - Mejoras y nuevas funcionalidades
+...
 
-## Integrantes
-
+### Créditos
+El proyecto original fue desarrollado colaborativamente por los integrantes del equipo durante el curso Full Stack MERN. 
 | Apellido y Nombre |
 |---|
 | Luciano Joaquin Maciel |
 | Imanol Perez |
-| Algañaraz Narella |
+| Algañaraz Narella (Yo)|
+
+Se reconoce la participación y contribución de todos sus integrantes.
+
+
+
+## Índice
+
+1. [Sitio en producción](#sitio-en-producción)
+2. [Funcionalidades](#funcionalidades)
+3. [Arquitectura](#arquitectura)
+4. [Requisitos previos](#requisitos-previos)
+5. [Variables de entorno](#variables-de-entorno)
+6. [Instalación y ejecución](#instalación-y-ejecución)
+7. [Seed y usuarios de prueba](#seed-y-usuarios-de-prueba)
+8. [Modelos de datos](#modelos-de-datos)
+9. [API REST](#api-rest)
+10. [Rutas del frontend](#rutas-del-frontend)
+11. [Autenticación y seguridad](#autenticación-y-seguridad)
+12. [Pruebas automáticas](#pruebas-automáticas)
+13. [Despliegue](#despliegue)
+14. [Decisiones técnicas](#decisiones-técnicas)
+15. [Problemas frecuentes](#problemas-frecuentes)
+16. [Entregas anteriores](#entregas-anteriores)
 
 ---
 
 ## Sitio en producción
 
-🔗 **Frontend (Vercel):** [https://muebleria-hermanos-jota-peach.vercel.app](https://muebleria-hermanos-jota-peach.vercel.app)
+🔗 **Frontend (Vercel):** 
 
-🔗 **Backend / API (Render):** [https://muebleria-hermanos-jota-backend.onrender.com](https://muebleria-hermanos-jota-backend.onrender.com)
+🔗 **Backend / API (Render):** 
 
 🗄️ **Base de datos:** MongoDB Atlas
 
