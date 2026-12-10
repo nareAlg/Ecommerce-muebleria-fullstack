@@ -10,21 +10,19 @@ function ManejadorErrores(err, req, res, next) {
   let status = err.status || 500;
   let mensaje = err.message || "Error interno del servidor";
   let detalles;
-  
+    
 // faltan campos obligatorios
   if  (err.name === "ValidationError") {
     status = 400;
     detalles = Object.values(err.errors).map((e) => ({
       campo: e.path,
-      mensaje:
-       e.name === "CastError"
+      mensaje: e.name === "CastError"
         ? `El valor ${e.value} no es válido para el campo "${e.path}"`
-         : e.message,
+        : e.message,
     }));
-mensaje = "Los datos del producto no son válidos"; 
- 
- 
+    mensaje = "Los datos del producto no son válidos"; 
   }
+
 // El id no tiene formato de ObjectId de Mongo
   if (err.name === "CastError") {
     status = 400;
@@ -35,7 +33,7 @@ mensaje = "Los datos del producto no son válidos";
     status = 409;
     mensaje = "Ya existe un recurso con esos datos";
   }
- 
+  
   console.error(`Error ${status}: ${mensaje}`);
 
   const respuesta = { error: { mensaje }, mensaje };

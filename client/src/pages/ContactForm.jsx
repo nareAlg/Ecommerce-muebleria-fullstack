@@ -69,7 +69,7 @@ function ContactForm() {
     setEnviado(false);
     toast.success("¡Mensaje enviado! Te responderemos a la brevedad.", {
       position: "top-center",
-			duration: 5000,
+      duration: 5000,
     });
   };
 

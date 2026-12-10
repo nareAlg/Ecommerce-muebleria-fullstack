@@ -13,14 +13,9 @@ Esta versión parte del proyecto colaborativo original y tiene como objetivo con
 ...
 
 ### Créditos
-El proyecto original fue desarrollado colaborativamente por los integrantes del equipo durante el curso Full Stack MERN. 
-| Apellido y Nombre |
-|---|
-| Luciano Joaquin Maciel |
-| Imanol Perez |
-| Algañaraz Narella (Yo)|
+El proyecto original fue desarrollado colaborativamente junto a Imanol Perez y Luciano Joaquín Maciel durante el curso Full Stack MERN. 
 
-Se reconoce la participación y contribución de todos sus integrantes.
+Se reconoce la participación y contribución de los integrantes del equipo.
 
 
 
