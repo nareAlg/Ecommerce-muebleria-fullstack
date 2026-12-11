@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
+import { useCart } from "../../context/CartContext.jsx";
 
-function ProductCard({ producto, onAgregar, cantidadEnCarrito = 0 }) {
+function ProductCard({ producto, cantidadEnCarrito = 0 }) {
+  const { agregarAlCarrito } = useCart();
   const sinStock = producto.stock - cantidadEnCarrito <= 0;
 
   return (
@@ -36,7 +38,7 @@ function ProductCard({ producto, onAgregar, cantidadEnCarrito = 0 }) {
             <button
               type="button"
               className="product-card__btn"
-              onClick={onAgregar}
+              onClick={() => agregarAlCarrito(producto)}
               disabled={sinStock}
             >
               {sinStock ? "Sin stock" : "Agregar al carrito"}

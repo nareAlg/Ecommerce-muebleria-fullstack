@@ -3,12 +3,14 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import toast from "react-hot-toast";
 import { SkeletonDetalle } from "../components/Skeletons";
 import { useAuth } from "../context/AuthContext.jsx";
+import { useCart } from "../context/CartContext.jsx";
 
 const base = import.meta.env.VITE_API_URL || "";
 
-function ProductDetail({ carrito, onAgregar, onProductoModificado }) {
+function ProductDetail({ onProductoModificado }) {
   const { id } = useParams();
   const { token, usuario, logout } = useAuth();
+  const { carrito, agregarAlCarrito } = useCart();
   const navigate = useNavigate();
   const [producto, setProducto] = useState(null);
   const [cargando, setCargando] = useState(true);
@@ -174,7 +176,7 @@ function ProductDetail({ carrito, onAgregar, onProductoModificado }) {
                   className="btn btn--primary"
                   disabled={disponibles <= 0}
                   onClick={() => {
-                    onAgregar(producto, cantidadValida);
+                    agregarAlCarrito(producto, cantidadValida);
                     setCantidad("1");
                   }}
                 >

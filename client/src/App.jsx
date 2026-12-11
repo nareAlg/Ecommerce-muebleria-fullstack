@@ -18,10 +18,9 @@ import ProtectedRoute from "./components/ProtectedRoute";
 
 import MisPedidos from "./pages/MisPedidos";
 import Perfil from "./pages/Perfil";
-import { useCart } from "./context/CartContext";
+
 
 function App() {
-  const { carrito, agregarAlCarrito, cantidadCarrito } = useCart();
   const [categoriaSeleccionada, setCategoria] = useState("");
   const [busqueda, setBusqueda] = useState("");
   const location = useLocation();
@@ -53,7 +52,6 @@ function App() {
       <Navbar
         vista={vista}
         onNavigate={limpiarFiltros}
-        cantidadCarrito={cantidadCarrito}
       />
 
       <main id="main">
@@ -74,11 +72,9 @@ function App() {
             path="/productos"
             element={
               <Catalogo
-                carrito={carrito}
                 productos={productos}
                 cargando={cargandoProductos}
                 error={errorProductos}
-                onAgregar={agregarAlCarrito}
                 categoriaSeleccionada={categoriaSeleccionada}
                 setCategoria={setCategoria}
                 busqueda={busqueda}
@@ -90,8 +86,6 @@ function App() {
             path="/productos/:id"
             element={
               <ProductDetail
-                carrito={carrito}
-                onAgregar={agregarAlCarrito}
                 onProductoModificado={recargarProductos}
               />
             }

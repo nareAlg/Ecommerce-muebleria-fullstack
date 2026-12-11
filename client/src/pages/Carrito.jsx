@@ -22,11 +22,15 @@ function Carrito({ onNavigate, onCompraRealizada }) {
 
   const cambiarCantidad = (_id, cambio) => {
     setCarrito((carritoAnterior) =>
-      carritoAnterior.map((producto) =>
-        producto._id === _id && producto.cantidad + cambio > 0
-          ? { ...producto, cantidad: producto.cantidad + cambio }
-          : producto,
-      ),
+      carritoAnterior.map((producto) => {
+        const nuevaCantidad = producto.cantidad + cambio;
+
+        if (producto._id === _id && nuevaCantidad > 0 && nuevaCantidad <= producto.stock) {
+          return { ...producto, cantidad: nuevaCantidad };
+        }
+        
+        return producto;
+      }),
     );
   };
 

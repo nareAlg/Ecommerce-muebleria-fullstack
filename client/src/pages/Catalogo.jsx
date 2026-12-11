@@ -1,9 +1,9 @@
 import ProductCard from "../components/catalogo/ProductCard";
 import HeaderCatalog from "../components/catalogo/HeaderCatalog";
 import { SkeletonCatalogo } from "../components/Skeletons";
+import { useCart } from "../context/CartContext";
 
 function Catalogo({
-  carrito,
   categoriaSeleccionada,
   setCategoria,
   busqueda,
@@ -11,8 +11,8 @@ function Catalogo({
   productos,
   cargando,
   error,
-  onAgregar,
 }) {
+  const { carrito } = useCart();
   return (
     <>
       <section className="catalog" aria-labelledby="catalog-title">
@@ -74,7 +74,6 @@ function Catalogo({
                     carrito.find((item) => item._id === producto._id)
                       ?.cantidad || 0
                   }
-                  onAgregar={() => onAgregar(producto)}
                 />
               ))}
             </ul>

@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useCart } from "../context/CartContext.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 
-function Navbar({ vista, onNavigate, cantidadCarrito }) {
+function Navbar({ vista, onNavigate }) {
   const [menuAbierto, setMenuAbierto] = useState(false);
+  const { cantidadCarrito } = useCart();
   const { usuario, logout } = useAuth();
 
   const ir = () => {
